@@ -1,12 +1,12 @@
 <html>
+
 <head>
     <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
+
 <body>
     <h1>外部ログインページ</h1>
-    <div id="g_id_onload"
-         data-client_id="YOUR_WEB_CLIENT_ID" 
-         data-callback="handleCredentialResponse">
+    <div id="g_id_onload" data-client_id="1049878222012-tromh38165m6n4vcg9atv5u7abqh4euq.apps.googleusercontent.com" data-callback="handleCredentialResponse">
     </div>
     <div class="g_id_signin" data-type="standard"></div>
 
@@ -14,7 +14,7 @@
         function handleCredentialResponse(response) {
             // 3. 認証情報 (ID Token) を取得
             const id_token = response.credential;
-            
+
             // 4. Flutterアプリにリダイレクトして情報を引き渡す
             // ここで、リダイレクトURLとしてFlutter WebアプリのURLを使用し、
             // IDトークンをパラメータとして渡します。
@@ -22,4 +22,5 @@
         }
     </script>
 </body>
+
 </html>
